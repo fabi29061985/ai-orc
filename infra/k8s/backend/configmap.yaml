@@ -1,0 +1,23 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: backend-config
+  namespace: ai-orc
+data:
+  AI_ORC_DEBUG: "false"
+  AI_ORC_CORS_ORIGINS: '["https://ai-orc.example.com"]'
+  AI_ORC_API_PREFIX: "/api/v1"
+  DB_HOST: "postgres"
+  DB_PORT: "5432"
+  DB_NAME: "ai_orc"
+  DB_USER: "ai_orc"
+  REDIS_HOST: "redis"
+  REDIS_PORT: "6379"
+  REDIS_DB: "0"
+  RABBITMQ_HOST: "rabbitmq"
+  RABBITMQ_PORT: "5672"
+  RABBITMQ_USER: "ai_orc"
+  LLM_OLLAMA_BASE_URL: "http://ollama:11434"
+  LLM_DEFAULT_HEAVY_MODEL: "claude-sonnet-4-20250514"
+  LLM_DEFAULT_MEDIUM_MODEL: "gpt-4o-mini"
+  LLM_DEFAULT_LIGHT_MODEL: "llama3.2"

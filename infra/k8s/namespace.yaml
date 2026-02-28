@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: ai-orc
+  labels:
+    app.kubernetes.io/name: ai-orc
+    app.kubernetes.io/part-of: ai-orc
